@@ -3,11 +3,7 @@
   <h1>Emerson Nunes</h1>
   <p><strong>Full-Stack Developer</strong></p>
   <p>EU citizen (Portugal 🇵🇹) — open to relocating to the Netherlands<br>On-site / hybrid · No visa sponsorship required</p>
-  <p>
-    <a href="https://enunes.net">https://enunes.net</a>
-    ·
-    <a href="https://www.linkedin.com/in/emerson-nunes5">LinkedIn</a>
-  </p>
+  <p><a href="https://www.linkedin.com/in/emerson-nunes5">LinkedIn</a></p>
 </div>
 
 ---
